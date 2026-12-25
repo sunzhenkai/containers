@@ -219,4 +219,4 @@ A: 数据存储在 Docker volumes 中，可通过 `docker volume inspect common-
 
 ## 📄 License
 
-MIT
+[MITNC-1.1](../LICENSE)
